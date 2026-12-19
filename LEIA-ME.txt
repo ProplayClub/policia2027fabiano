@@ -1,6 +1,4 @@
-POLÍCIA 2027 — FABIANO — V26-F04
-Planejamento físico V002, 19/12/2026 a 31/03/2027.
-Publique os arquivos desta pasta na raiz do repositório policia2027fabiano.
-Se a F03 já estiver publicada, substitua index.html e service-worker.js.
-Configuração Firebase preservada. Dados pessoais e JSON de referências não fazem parte deste pacote.
-Faça backup antes de atualizar. Entre com a conta autorizada e confirme a sincronização.
+POLÍCIA 2027 — FABIANO — V26-F05
+Correção de importação de referências iniciais incompletas; preserva dados existentes.
+Atualização: substituir index.html e service-worker.js. Não publicar JSON privado.
+Planejamento V002 e configuração Firebase preservados.
