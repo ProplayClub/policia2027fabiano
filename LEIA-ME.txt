@@ -1,2 +1,6 @@
-POLÍCIA 2027 — FABIANO | V26-F01 | Planejamento V001
-Publique os arquivos desta pasta na raiz do repositório exclusivo. Firebase ainda não configurado: modo local. Após configurar, faça login antes de iniciar registros e importar referências privadas. Não publique o JSON privado nem as regras de acesso.
+POLÍCIA 2027 — FABIANO — V26-F03
+Planejamento físico V002, 19/12/2026 a 31/03/2027.
+Publique os arquivos desta pasta na raiz do repositório policia2027fabiano.
+Se a F02 já estiver publicada, substitua index.html, service-worker.js e manifest.json.
+Configuração Firebase preservada. Dados pessoais e JSON de referências não fazem parte deste pacote.
+Faça backup antes de atualizar. Entre com a conta autorizada e confirme a sincronização.
