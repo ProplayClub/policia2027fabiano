@@ -1,4 +1,4 @@
-const PREFIX='policia2027fabiano-', CACHE=PREFIX+'v26-f03';
+const PREFIX='policia2027fabiano-', CACHE=PREFIX+'v26-f04';
 const ASSETS=['./','./index.html','./manifest.json','./firebase-config.js','./firebase-config.js?v=f03','./icon.svg?v=f03','./icon-192.png','./icon-192.png?v=f03','./icon-512.png','./icon-512.png?v=f03','./icon-maskable-512.png','./icon-maskable-512.png?v=f03','./banner-topo-pc.webp','./banner-topo-pc.webp?v=f03','./banner-topo-mobile.webp','./banner-topo-mobile.webp?v=f03','./abertura-fabiano.webp','./GCM.ico'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
